@@ -26,6 +26,9 @@
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
 
-**Coding Agents:**
+**Tools:**
 
 ![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?style=flat&logo=claude&logoColor=white)
+![herdr](https://img.shields.io/badge/herdr-2F2F2F?style=flat)
+![Ghostty](https://img.shields.io/badge/Ghostty-3551F3?style=flat&logo=ghostty&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat)
