@@ -21,4 +21,4 @@
 
 #### Elsewhere
 
-[LinkedIn](https://linkedin.com/in/thedivic) · [divicnikola@gmail.com](mailto:divicnikola@gmail.com)
+[LinkedIn](https://linkedin.com/in/thedivic) · [X](https://x.com/blockmechanicc) · [nikola@divic.dev](mailto:nikola@divic.dev)
