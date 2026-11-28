@@ -29,7 +29,3 @@
 **Coding Agents:**
 
 ![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?style=flat&logo=claude&logoColor=white)
-
-#### Elsewhere
-
-[LinkedIn](https://linkedin.com/in/thedivic) · [X](https://x.com/blockmechanicc) · [nikola@divic.dev](mailto:nikola@divic.dev)
